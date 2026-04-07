@@ -10,10 +10,7 @@ Complete **Console-based Hotel Booking System** in Python!
 ✅ Real-time updates  
 
 ## 🛏️ **Rooms Available**
-ROOM           TYPE           PRICE
-101            SINGLE
-102            SINGLE
-103
-104
-201
-201
+🔹 Single Rooms: 2 × ₹2,000 
+🔹 Double Rooms: 2 × ₹3,500 
+🔹 Suite Rooms: 2 × ₹5,000 
+✅ ALL ROOMS READY!
